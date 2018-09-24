@@ -13,6 +13,13 @@ It opens the video in popup it supports Youtube, Vimeo, MP4 video
 
 ![](https://github.com/rajeshsingh520/pisol-siteorigin-widget/blob/master/images/carousel.png)
 
+## Wow Slider
+
+**Input**: Slide title, description, link, image and color
+It adds animate.css library for title animation and bootstrap.js and bootstrap.css for the slider code
+
+![](https://github.com/rajeshsingh520/pisol-siteorigin-widget/blob/master/images/wow-slider.png)
+
 
 
 
